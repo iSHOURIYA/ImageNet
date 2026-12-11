@@ -1,0 +1,13 @@
+[project]
+name = "image-captioning-class-project"
+version = "0.1.0"
+description = "Lightweight image captioning with precomputed Flickr8k CNN features"
+requires-python = ">=3.12"
+dependencies = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "Pillow>=10.0",
+  "tqdm>=4.66",
+  "nltk>=3.8",
+  "numpy>=1.24",
+]
